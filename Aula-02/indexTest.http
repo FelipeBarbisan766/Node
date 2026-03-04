@@ -1,0 +1,15 @@
+POST http://localhost:3500/alunos
+Content-Type: application/json
+
+{
+    "id": 4,
+    "nome": "João Silva"
+}
+
+###
+
+GET  http://localhost:3500/alunos
+
+###
+
+DELETE  http://localhost:3500/alunos/3

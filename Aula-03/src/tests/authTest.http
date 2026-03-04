@@ -1,0 +1,27 @@
+@host = http://
+@dominio = localhost
+@port = :3500
+@endpoint = /auth
+@apiurl = {{host}}{{dominio}}{{port}}{{endpoint}}
+@ContentType = application/json; charset=UTF-8
+
+###
+# Retorna o usuario logado
+PUT {{apiurl}}/login
+Content-Type: {{ContentType}}
+
+    {
+        "login": "felipe",
+        "password": "123456"
+    }
+###
+# Nao é para retornar nada 
+PUT {{apiurl}}/logout
+Content-Type: {{ContentType}}
+
+    {
+        "login": "felipe",
+        "password": "123456"
+    }
+
+

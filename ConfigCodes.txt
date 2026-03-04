@@ -1,0 +1,9 @@
+#For start new Projects
+
+$npm init -y
+$npm install express
+
+#For run Project
+
+$node index.js
+$node --watch index.js

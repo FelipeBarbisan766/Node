@@ -1,0 +1,23 @@
+GET http://localhost:3500/alunos
+
+###
+
+POST http://localhost:3500/alunos
+Content-Type: application/json; charset=UTF-8
+ 
+ {
+    "id": 4,
+    "nome": "Manoel"
+  }
+###
+
+PUT http://localhost:3500/alunos/4
+Content-Type: application/json; charset=UTF-8
+ 
+ {
+    "id": 4,
+    "nome": "Vitor"
+  }
+
+###
+DELETE http://localhost:3500/alunos/4
